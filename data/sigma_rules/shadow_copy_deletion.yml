@@ -1,0 +1,19 @@
+title: Volume Shadow Copy Deletion (Ransomware Precursor)
+id: 8f3b6a2e-0000-4a3b-9e21-000000000002
+status: experimental
+description: >
+  Detects use of vssadmin to delete shadow copies - a common step
+  immediately before ransomware encryption, intended to block recovery.
+logsource:
+  category: process_creation
+  product: windows
+detection:
+  selection:
+    process_name|contains: "vssadmin"
+    command_line|contains: "delete shadows"
+  condition: selection
+level: critical
+tags:
+  - attack.impact
+  - attack.t1490
+technique_name: "Inhibit System Recovery"

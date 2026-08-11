@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+python-dotenv
+pyyaml
+python-evtx
+chromadb
+langchain-core
+langchain-groq

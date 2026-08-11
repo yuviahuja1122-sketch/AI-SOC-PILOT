@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+html,
+body,
+#root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Inter, system-ui, sans-serif;
+  background:
+      radial-gradient(circle at top,#0b2440 0%,#030712 60%),
+      #020617;
+  color:white;
+  overflow:hidden;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#164e63;
+    border-radius:20px;
+}
+
+::-webkit-scrollbar-track{
+    background:transparent;
+}
+
+.glass{
+    background:rgba(15,23,42,.55);
+    backdrop-filter:blur(18px);
+    border:1px solid rgba(255,255,255,.08);
+}
+
+.glow{
+    box-shadow:
+        0 0 10px rgba(0,255,255,.08),
+        0 0 35px rgba(0,255,255,.08);
+}
